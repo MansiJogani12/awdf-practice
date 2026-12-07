@@ -10,6 +10,7 @@ My first React practical project.
 ## Technology
 - React.js
 - JavaScript
+-vite 
 
 ## Run Project
 npm install
